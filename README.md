@@ -2,6 +2,8 @@
 
 ### *Knowledge-Driven Stateful Hierarchical RAG for Long Narrative Reasoning*
 
+<img width="2655" height="2993" alt="Frame 1 (2)" src="https://github.com/user-attachments/assets/0bea7913-b2e9-448d-a42c-33ff99de7825" />
+
 ---
 
 ## 🚨 IMPORTANT — READ THIS FIRST
