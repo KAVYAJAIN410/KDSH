@@ -1,4 +1,4 @@
-# 🧠 KDSH-RAG
+# KDSH-RAG
 
 ### *Knowledge-Driven Stateful Hierarchical RAG for Long Narrative Reasoning*
 
@@ -6,9 +6,9 @@
 
 ---
 
-## 🚨 IMPORTANT — READ THIS FIRST
+## IMPORTANT — READ THIS FIRST
 
-### ▶️ How to Run a Quick Test
+### How to Run a Quick Test
 
 1. **Place your test file**
    Put `test.csv` **directly in the root folder** of the repository.
@@ -19,11 +19,11 @@
 3. **Result**
    After completion, a file named **`result.csv`** will be generated **in the root folder**.
 
-📌 **No other setup is required for basic testing.**
+ **No other setup is required for basic testing.**
 
 ---
 
-## 📌 Dataset & Embeddings (Very Important)
+## Dataset & Embeddings (Very Important)
 
 
 * Precomputed embeddings are **available only for 2 novels**.
